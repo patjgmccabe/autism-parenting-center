@@ -60,6 +60,8 @@
       needs: ['moments', 'starting'], subs: ['changes', 'basics'], formats: ['read'] },
     { href: 'blog/visual-schedules-autism.html', icon: '🖼️', cls: 'card-blog', tKey: 'tf_res_visualschedulesarticle_t', dKey: 'tf_res_visualschedulesarticle_d', lKey: null,
       needs: ['routines', 'starting'], subs: ['wholeday', 'basics'], formats: ['read'] },
+    { href: 'blog/autistic-child-repeating-same-question.html', icon: '🔁', cls: 'card-blog', tKey: 'tf_res_repeatingquestion_t', dKey: 'tf_res_repeatingquestion_d', lKey: null,
+      needs: ['routines', 'moments', 'communication'], subs: ['firstthen', 'changes', 'asking'], formats: ['read'] },
     { href: 'blog/free-autism-resources.html', icon: '🎁', cls: 'card-blog', tKey: 'tf_res_freeresources_t', dKey: 'tf_res_freeresources_d', lKey: null,
       needs: ['starting'], subs: ['basics', 'newdx'], formats: ['read'] },
     { href: 'directory.html', icon: '🗂️', cls: 'card-directory', tKey: 'card_dir_title', dKey: 'card_dir_desc', lKey: 'card_dir_link',
