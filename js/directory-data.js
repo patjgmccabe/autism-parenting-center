@@ -2551,7 +2551,7 @@ const DIRECTORY_DATA = {
       name: "Ohio Help Me Grow – Early Intervention",
       category: "government",
       description: "Ohio's IDEA Part C early intervention program connecting families of children birth to age 3 with developmental delays to therapies, service coordinators, and individualized family support plans.",
-      website: "https://childrenandyouth.ohio.gov/for-families/early-childhood-development/help-me-grow",
+      website: "https://www.helpmegrow.org",
       phone: "800-755-4769"
     },
 
@@ -3062,14 +3062,14 @@ const DIRECTORY_DATA = {
       name: "Tennessee Division of Intellectual Disabilities (DIDD)",
       category: "government",
       description: "Administers Tennessee's Medicaid HCBS waivers and state-funded services for individuals with intellectual disabilities and autism, supporting residential, employment, and family programs.",
-      website: "https://www.tn.gov/didd.html",
+      website: "https://www.tn.gov/disability-and-aging/",
       phone: "615-532-6530"
     },
     {
       name: "Tennessee Department of Education – Special Education",
       category: "government",
       description: "Oversees IDEA compliance and special education for Tennessee students with disabilities, providing guidance on IEPs, due process rights, and compliance monitoring.",
-      website: "https://www.tn.gov/education/districts/special-populations/special-education.html",
+      website: "https://www.tn.gov/education/families/student-support/special-education.html",
       phone: "615-741-2851"
     },
     {
