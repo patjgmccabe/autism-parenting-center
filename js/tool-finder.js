@@ -58,6 +58,8 @@
       needs: ['communication'], subs: ['nottalking'], formats: ['read'] },
     { href: 'blog/what-is-a-social-story.html', icon: '📘', cls: 'card-blog', tKey: 'tf_res_socialstoryarticle_t', dKey: 'tf_res_socialstoryarticle_d', lKey: null,
       needs: ['moments', 'starting'], subs: ['changes', 'basics'], formats: ['read'] },
+    { href: 'blog/sick-day-social-story-autism.html', icon: '🤒', cls: 'card-blog', tKey: 'tf_res_sickdaystory_t', dKey: 'tf_res_sickdaystory_d', lKey: null,
+      needs: ['moments', 'routines', 'communication'], subs: ['changes', 'stories', 'bigfeelings'], formats: ['read'] },
     { href: 'blog/visual-schedules-autism.html', icon: '🖼️', cls: 'card-blog', tKey: 'tf_res_visualschedulesarticle_t', dKey: 'tf_res_visualschedulesarticle_d', lKey: null,
       needs: ['routines', 'starting'], subs: ['wholeday', 'basics'], formats: ['read'] },
     { href: 'blog/autistic-child-repeating-same-question.html', icon: '🔁', cls: 'card-blog', tKey: 'tf_res_repeatingquestion_t', dKey: 'tf_res_repeatingquestion_d', lKey: null,
